@@ -7,7 +7,7 @@ import { rebuildAll } from "./recipes.js";
 import { readTheme, saveTheme } from "./theme.js";
 import { claimUsername } from "./share.js";
 
-const APPV = "24.11.2026, Stand 44";
+const APPV = "30.11.2026, Stand 45";
 const ALLSTORES = ["REWE","Lidl","Penny","Aldi","Edeka","Kaufland","Netto"];
 let pending = null;
 
